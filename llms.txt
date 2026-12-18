@@ -1,0 +1,19 @@
+# Metastack
+
+> Software development agency: UX/UI design, agent-native engineering, and product development for ambitious teams.
+
+Base URL: https://metastack.studio/
+
+This site is the public marketing presence for Metastack Consulting LLC. Primary calls to action use [Cal.com](https://cal.com/metastack/30min). Machine-readable copies of key pages use Markdown at the same paths with `.md` appended (for example, `/index.md`).
+
+## Core pages
+
+- [Home](index.md): Services, approach, and contact — canonical landing content
+- [Privacy policy](privacy/): Data and privacy practices
+- [Terms and conditions](terms-and-conditions/): General site terms
+- [Terms of service](terms-of-service/): Service engagement terms
+
+## Discovery
+
+- [Sitemap](sitemap-index.xml): XML sitemap for crawlers
+- [Robots](robots.txt): Crawler rules
